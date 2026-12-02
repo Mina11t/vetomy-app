@@ -1,0 +1,9 @@
+{
+  "appId": "com.vetomy.app",
+  "appName": "Vetomy",
+  "webDir": "www",
+  "server": {
+    "url": "https://salmasalma1.github.io/vetomy/",
+    "androidScheme": "https"
+  }
+}
